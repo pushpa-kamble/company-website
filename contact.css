@@ -1,0 +1,161 @@
+/* HERO */
+.contact-hero{
+height:40vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("images/main_poster.jpg");
+background-size:cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+animation: fadeIn 2s ease-in-out;
+}
+
+.contact-hero h1{
+font-size:40px;
+animation: slideDown 1.5s ease;
+}
+
+.contact-hero p{
+margin-top:10px;
+opacity:0.9;
+}
+
+/* MAIN LAYOUT */
+.contact-container{
+display:flex;
+gap:40px;
+padding:50px;
+animation: fadeUp 1.5s ease;
+}
+
+/* FORM */
+.contact-form{
+flex:1;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.contact-form:hover{
+transform: translateY(-5px);
+}
+
+.contact-form h2{
+margin-bottom:20px;
+}
+
+/* INPUTS */
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+transition:0.3s;
+}
+
+input:focus, textarea:focus{
+border-color:#38bdf8;
+outline:none;
+box-shadow:0 0 5px #38bdf8;
+}
+
+/* BUTTON */
+button{
+background:#38bdf8;
+color:white;
+padding:12px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#0284c7;
+transform: scale(1.05);
+}
+
+/* RIGHT SIDE */
+.contact-info{
+flex:1;
+text-align:center;
+animation: fadeIn 2s ease;
+}
+
+/* .contact-info video{
+width:100%;
+border-radius:15px;
+margin-bottom:20px;
+transition:0.4s;
+} */
+ .contact-info video{
+width:100%;
+height:250px;          /* 👈 इथे height fix केली */
+object-fit: cover;     /* 👈 image सारखा crop होईल */
+border-radius:15px;
+margin-bottom:20px;
+transition:0.4s;
+}
+
+/* .contact-info video:hover{
+transform: scale(1.05);
+} */
+
+.info-box{
+background:linear-gradient(135deg,#0ea5e9,#0284c7);
+color:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+animation: fadeUp 2s ease;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes slideDown{
+from{
+transform:translateY(-50px);
+opacity:0;
+}
+to{
+transform:translateY(0);
+opacity:1;
+}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.contact-container{
+flex-direction:column;
+padding:20px;
+}
+
+.contact-hero h1{
+font-size:28px;
+}
+}

@@ -1,0 +1,166 @@
+ /* HERO PREMIUM */
+.services-hero{
+height:50vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("images/main_poster.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+
+/* 🔥 smooth zoom animation */
+animation: zoomBg 10s infinite alternate;
+}
+
+/* TEXT ANIMATION */
+.services-hero h1{
+font-size:45px;
+letter-spacing:1px;
+animation: slideDown 1s ease;
+}
+
+.services-hero h4{
+margin-top:10px;
+font-weight:300;
+opacity:0.9;
+animation: fadeIn 2s ease;
+}
+
+/* ✨ BACKGROUND ZOOM EFFECT */
+@keyframes zoomBg{
+from{
+background-size:100%;
+}
+to{
+background-size:110%;
+}
+}
+
+.services-hero h1{
+font-size:40px;
+animation: slideDown 1s ease;
+}
+
+/* GRID */
+.services-container{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+padding:50px;
+}
+
+/* GLASS CARD */
+.service-card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+border-radius:15px;
+padding:20px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+transition:0.4s;
+opacity:0;
+transform:translateY(40px);
+animation:fadeUp 1s forwards;
+}
+
+/* ANIMATION DELAY */
+.service-card:nth-child(1){animation-delay:0.2s;}
+.service-card:nth-child(2){animation-delay:0.4s;}
+.service-card:nth-child(3){animation-delay:0.6s;}
+.service-card:nth-child(4){animation-delay:0.8s;}
+.service-card:nth-child(5){animation-delay:1s;}
+.service-card:nth-child(6){animation-delay:1.2s;}
+
+/* IMAGE */
+.service-card img{
+width:100%;
+border-radius:10px;
+transition:0.4s;
+}
+
+/* HOVER */
+.service-card:hover{
+transform:translateY(-12px) scale(1.03);
+box-shadow:0 15px 30px rgba(0,0,0,0.3);
+}
+
+.service-card:hover img{
+transform:scale(1.1);
+}
+
+/* TEXT */
+.service-card h3{
+margin-top:10px;
+color:#000;
+}
+
+.service-card p{
+font-size:14px;
+color:#333;
+margin-bottom:10px;
+}
+
+/* BUTTON */
+.service-card button{
+padding:8px 15px;
+border:none;
+background:#38bdf8;
+color:white;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.service-card button:hover{
+background:#0284c7;
+transform:scale(1.1);
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes slideDown{
+from{
+transform:translateY(-50px);
+opacity:0;
+}
+to{
+transform:translateY(0);
+opacity:1;
+}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.services-container{
+grid-template-columns:repeat(2,1fr);
+}
+}
+
+@media(max-width:480px){
+.services-container{
+grid-template-columns:1fr;
+}
+
+.services-hero h1{
+font-size:28px;
+}
+}
